@@ -1,2 +1,2 @@
-* How to [contribute](contributing.md)
+* How to [contribute](contributing)
 
