@@ -2,6 +2,4 @@ All contributors to Tektite will need to sign the Contributor License Agreement 
 
 The CLA we use is essentially identical to the Apache Software Foundation CLA (the CLA you would have to sign if you contributed to an Apache project).
 
-You will be automatically prompted to sign it electronically when you submit a pull request.
-
-Here is the [text of the CLA](https://gist.github.com/purplefox/bec649c50c99ddb75b0837a8794d4b90)
+Please [download the CLA](https://github.com/spirit-labs/docs/blob/main/icla.pdf), fill it in, then email it to `spiritsoftinfo@gmail.com`
