@@ -2,3 +2,4 @@
 
 * [Running tests](running_tests)
 * [Updating site docs](updating_docs)
+* [Regenerating test certificates](regen_certs)
